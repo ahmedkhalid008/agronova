@@ -151,10 +151,8 @@ VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
 
 | Name | Role | Affiliation |
 |---|---|---|
-| **Al Wahed Fardin** | Team lead | UITS |
-| **Md. Ahnaf Tahmid Nafi** | Data scientist | GUB |
-| **Abrar Sahriar Khan** | Researcher | UITS |
-| **Ramisa Anjum Simi** | Designer | UITS |
+| **Khalid Ahmed Tepu** | Team lead | UITS |
+| **Arman** | Researcher | UITS |
 | **Ramis Fariha Bhabna** | Presenter / storyteller | UITS |
 | **Erina Siddiqua Eram** | Researcher | UITS |
 
