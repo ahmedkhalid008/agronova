@@ -24,7 +24,7 @@ import novaMascot from "../assets/nova-mascot.png";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "AgroNova — Your AI Farm Companion | NASA Space Apps 2026" },
+      { title: "AgroNova — Your AI Farm Companion | AI Builders Congress 2026" },
       {
         name: "description",
         content:
@@ -619,7 +619,7 @@ function FinalCta() {
           Let's farm with the sky, together.
         </h2>
         <p className="text-muted-foreground mx-auto mt-4 max-w-xl text-lg">
-          AgroNova is Team Vision-X's entry for the NASA Space Apps Challenge 2026 — Field Shift.
+          AgroNova is Team Vision-X's entry for the AI Builders Congress 2026 — Field Shift.
           We're building it with and for farming communities.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-4">
@@ -655,7 +655,7 @@ function Footer() {
           </div>
           <div className="flex flex-wrap items-center justify-center gap-4 text-muted-foreground">
             <p>
-              Built by Team Vision-X for NASA Space Apps Challenge 2026 · Powered by open NASA Earth
+              Built by Team Vision-X for AI Builders Congress 2026 · Powered by open NASA Earth
               data
             </p>
             <div className="flex items-center gap-3">

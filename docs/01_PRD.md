@@ -1,7 +1,7 @@
 # 01 — Product Requirements Document (PRD)
 
 **Project:** AgroNova (working name — see README for renaming notes)
-**Challenge:** NASA Space Apps Challenge 2026 — _Field Shift: Adapting Farms with NASA Data_
+**Challenge:** AI Builders Congress 2026 — _Field Shift: Adapting Farms with NASA Data_
 **Team:** Voyagers
 
 ---
@@ -75,4 +75,4 @@ See `TASKS.md` for the day-by-day build plan through the submission deadline.
 
 ## 10. Stakeholders
 
-Team Voyagers (build) · NASA Space Apps judges (evaluators) · smallholder farmers (end users, represented via personas above) · agri-extension NGOs (secondary/B2B users, see 12_MONETIZATION.md).
+AgroNova AI Team (build) · AI Builders Congress judges (evaluators) · smallholder farmers (end users, represented via personas above) · agri-extension NGOs (secondary/B2B users, see 12_MONETIZATION.md).

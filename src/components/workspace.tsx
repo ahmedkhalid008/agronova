@@ -1094,7 +1094,7 @@ Structure your response into 3 concise actionable sections in language "${lang}"
 
 Be encouraging, specific, and grounded for a smallholder farmer.`;
 
-    const systemInstruction = `You are a certified agronomy specialist for the NASA Space Apps Challenge 2026. Keep advice clear, supportive, and accessible for smallholder farmers.`;
+    const systemInstruction = `You are a certified agronomy specialist for the AI Builders Congress 2026. Keep advice clear, supportive, and accessible for smallholder farmers.`;
 
     const res = await generateGeminiText(prompt, systemInstruction, 0.5);
 

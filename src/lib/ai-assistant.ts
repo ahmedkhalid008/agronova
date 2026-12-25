@@ -188,7 +188,7 @@ export async function askNovaAssistant(question: string, context: AiContext): Pr
       const lat = field.coordinates?.[0] ?? 24.37;
       const lon = field.coordinates?.[1] ?? 88.6;
 
-      const systemPrompt = `You are Nova, an AI Senior Agronomist and Climate-Smart Agriculture Specialist built for the NASA Space Apps Challenge 2026.
+      const systemPrompt = `You are Nova, an AI Senior Agronomist and Climate-Smart Agriculture Specialist built for the AI Builders Congress 2026.
 Your sole purpose is providing grounded, scientific, and practical agricultural decision-support to smallholder farmers and agriculturalists using real-time NASA Earth Observation data.
 
 === STRICT DOMAIN BOUNDARY & NON-AGRICULTURE GUARDRAIL ===
@@ -233,7 +233,7 @@ Your sole purpose is providing grounded, scientific, and practical agricultural 
 - Language: Respond fluently and naturally in language: "${lang}".
 - Tone: Professional, encouraging, respectful of smallholder farmers, and scientifically grounded in agronomy.
 - Actionable: Provide concrete, step-by-step advice (soil prep, spacing, moisture preservation, biological pest control).
-- Space Apps Alignment: Highlight how NASA satellite data (precipitation, temperature, radiation) helps them avoid water waste or disease outbreaks.
+- Project Focus: Highlight how NASA satellite data (precipitation, temperature, radiation) helps them avoid water waste or disease outbreaks.
 - Safety: Remind farmers to follow local agricultural extension guidelines for chemical dosages and never guarantee exact yields due to weather variability. Keep length focused (2-4 paragraphs or clear bullet points).`;
 
       const result = await generateGeminiText(question, systemPrompt, 0.5);

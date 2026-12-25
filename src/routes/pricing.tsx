@@ -60,7 +60,7 @@ function PricingPage() {
       {/* Simple footer */}
       <footer className="border-t border-border px-5 py-8 text-center text-sm text-muted-foreground">
         <p>
-          © 2026 AgroNova · Built for NASA Space Apps Challenge 2026 ·{" "}
+          © 2026 AgroNova · Built for AI Builders Congress 2026 ·{" "}
           <Link to="/" className="text-primary hover:underline">
             Back to Home
           </Link>
